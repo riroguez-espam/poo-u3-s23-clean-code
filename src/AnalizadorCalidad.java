@@ -7,7 +7,7 @@ public class AnalizadorCalidad {
     private static final Pattern PATRON_CATCH_VACIO = Pattern.compile("catch\\s*\\([^)]*\\)\\s*\\{\\s*\\}");
     private static final Pattern PATRON_VARIABLE_UNA_LETRA = Pattern.compile("\\b(int|double|String)\\s+[a-zA-Z]\\s*(=|;)");
 
-    // TODO 2: Implementa reglas de analisis estatico para catch vacio, variable de una letra y bloque > 20 lineas.
+    // todo 2: implementa reglas de analisis estatico para catch vacio, variable de una letra y bloque > 20 lineas.
     public List<String> analizar(String[] lineas) {
         List<String> alertas = new ArrayList<>();
         if (lineas == null) {
