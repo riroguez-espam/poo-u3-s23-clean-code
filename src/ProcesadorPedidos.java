@@ -6,7 +6,7 @@ public class ProcesadorPedidos {
     private static final int CANTIDAD_MINIMA_MAYOREO = 5;
     private static final double TASA_IVA = 0.15;
 
-    // TODO 1: Refactoriza procesar en metodos cohesivos con nombres claros y constantes.
+    // todo 1: refactoriza procesar en metodos cohesivos con nombres claros y constantes.
     public String procesar(Pedido pedido) {
         double subtotal = calcularSubtotal(pedido);
         double descuento = calcularDescuento(pedido, subtotal);
